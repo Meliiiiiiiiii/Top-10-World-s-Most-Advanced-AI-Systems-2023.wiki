@@ -15,6 +15,6 @@
 Overall, AI has the potential to greatly enhance our daily lives and make them more efficient, productive, and enjoyable. However, it is important to ensure that AI is developed and used responsibly, with consideration for ethical and social implications.
 
 
-
+![AI](https://www.commercient.com/wp-content/uploads/2019/12/deepLearning.gif)
 
 
